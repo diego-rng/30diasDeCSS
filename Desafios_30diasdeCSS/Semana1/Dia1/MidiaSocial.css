@@ -1,0 +1,17 @@
+.items {
+  display: flex;
+  flex-direction: row;
+  gap: 70px;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+img {
+  max-height: 90px;
+  transform: rotate3d(1, 1, -1.5, 45deg)
+}
+
+img:hover {
+  
+}
