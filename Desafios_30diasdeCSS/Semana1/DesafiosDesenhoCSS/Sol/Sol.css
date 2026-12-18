@@ -1,0 +1,7 @@
+.sol {
+  border-radius: 100%;
+  background-color: yellow;
+  box-shadow: 0 0 30px 1px yellow;
+  width: 200px;
+  height: 200px;
+}
