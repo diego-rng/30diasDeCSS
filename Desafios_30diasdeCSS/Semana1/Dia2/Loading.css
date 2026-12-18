@@ -1,0 +1,31 @@
+.container  {
+  display: flex;
+  width: 100vw;
+  height: 100vh; 
+  justify-content: center;
+  place-items: center;
+}
+
+.circle {
+  border-radius: 100%;
+  width: 500px;
+  height: 500px;
+  position: absolute;
+  justify-self: center;
+  border-bottom: 4px solid black;
+  border-radius: 20rem;
+  box-shadow: 0 0 1px rgb(0 0 0 /20);
+  animation: spin 1s infinite linear;
+}
+
+span {
+  font-size: 60px;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+@keyframes spin {
+  0% {}
+  100% {
+    rotate: 360deg
+  }
+}
