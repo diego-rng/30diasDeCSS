@@ -1,0 +1,44 @@
+body {
+  padding: 0;
+  margin: 0;
+  font-family: 'Arial Black';
+  font-weight: bold;
+  font-size: 80px;
+}
+
+section {
+  background-color:#E8FFB0;
+  position: absolute;
+  box-sizing: border-box;
+  width: 100vw;
+  height: 100vh;
+}
+
+.left-div {
+  background-color: #E64658;
+  color: #E8FFB0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.slider {
+  gap: 30px;
+  position: absolute;
+  flex-direction: row;
+  white-space: nowrap;
+  top: 40vh;
+  animation: slider 20s linear infinite;
+}
+
+@keyframes slider {
+  from {
+    transform: translateX(100%)
+  }
+  to {
+    transform: translateX(-100%)
+  }
+}
