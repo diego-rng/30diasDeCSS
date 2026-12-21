@@ -1,7 +1,36 @@
+body {
+  width: 100vw;
+  height: 100vh;
+  padding: 0;
+  margin: 0;
+  background-color: lightblue;
+  overflow: hidden;
+}
+
 .sol {
   border-radius: 100%;
   background-color: yellow;
   box-shadow: 0 0 30px 1px yellow;
   width: 200px;
   height: 200px;
+}
+
+.raios {
+  box-shadow: 0 0 30px 1px yellow;
+  background-color: yellow;
+  width: 90vw;
+  height: 50px;
+  top: 260px;
+  left: 25px;
+  position: absolute;
+
+  &:nth-child(1) {
+    transform: skew(15deg, 15deg)
+  }
+  &:nth-child(2) {
+    transform: skew(45deg, 45deg);
+  }
+  &:nth-child(3) {
+    transform: skew(60deg, 60deg);
+  }
 }
