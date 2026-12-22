@@ -1,0 +1,48 @@
+body {
+  background-color: #0a191d;
+  padding: 0;
+  margin: 0;
+}
+
+div {
+  display: flex;
+  place-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+}
+
+.base {
+  background-color: gray;
+  width: 380px;
+  height: 30px;
+  position: absolute;
+  bottom: 0;
+  clip-path: polygon(
+    0% 50%,
+    0% 100%,
+    100% 100%,
+    100% 50%,
+    95% 50%,
+    95% 0%,
+    5% 0%,
+    5% 50%
+  );
+}
+
+.walls {
+  background-color: yellow;
+  width: 300px;
+  height: 300px;
+  position: absolute;
+  bottom: 30px;
+}
+
+.roof {
+  background-color: brown;
+  width: 400px;
+  height: 200px;
+  position: absolute;
+  bottom: 330px;
+  clip-path: polygon(50% 0%, 100% 100%, 0% 100%);
+}
