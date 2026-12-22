@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #353b48;
+  font-family: "montserrat", sans-serif
+}
+
+span {
+  color:pink;
+  font-weight: bold;
+}
+
+.button {
+  background-color: #353b48;
+  border: solid 4px pink; 
+  position: absolute;
+  top: 40vh;
+  left: 45vw;
+  padding: 10px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  cursor: pointer;
+}
+
+p {
+  height: 6px;
+  width: 15px;
+  background-color: #353b48;
+  transform: skewX(45deg) translateX(0);
+  position: absolute;
+
+  transition: transform 0.5s ease;
+
+  &:nth-child(1 of p) {
+    left: 20px;
+    top: -21px;
+  }
+  
+  &:nth-child(2 of p) {
+    right: 20px;
+    bottom: -21px;
+  }
+}
+
+.button:hover p {
+  &:nth-child(1 of p) {
+    transform: skewX(45deg) translateX(900%);
+  }
+  &:nth-child(2 of p) {
+    transform: skewX(45deg) translateX(-900%)
+  }
+}
