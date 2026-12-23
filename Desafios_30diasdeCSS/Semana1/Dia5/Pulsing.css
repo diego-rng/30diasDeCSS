@@ -1,0 +1,35 @@
+body {
+  background-color: #262626;
+  font-family: Verdana, sans-serif;
+}
+
+div {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  justify-content: center;
+  place-items: center;
+}
+
+.circle {
+  background-color: #177c80;
+  border-radius: 100%;
+  width: 100px;
+  height: 100px;
+  text-align: center;
+  line-height: 100px;
+  color: white;
+  animation: pulsing 1s linear infinite backwards;
+}
+
+@keyframes pulsing {
+  0% {
+    box-shadow: 0px 0px 0px 0px #177c80;
+  }
+  30% {
+    box-shadow: 0px 0px 0px 15px #177c80;
+  }
+  100% {
+    box-shadow: 0px 0px 0px 30px #177c8000;
+  }
+}
