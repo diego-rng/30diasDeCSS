@@ -27,15 +27,17 @@ div {
     95% 0%,
     5% 0%,
     5% 50%
-  );
+    );
+    border: solid black 1px;
 }
 
 .walls {
   background-color: yellow;
   width: 300px;
-  height: 300px;
+  height: 230px;
   position: absolute;
   bottom: 30px;
+  border: solid black 1px;
 }
 
 .roof {
@@ -43,6 +45,32 @@ div {
   width: 400px;
   height: 200px;
   position: absolute;
-  bottom: 330px;
+  bottom: 260px;
   clip-path: polygon(50% 0%, 100% 100%, 0% 100%);
+  border: solid black 1px;
+}
+
+.door {
+  width: 80px;
+  border: solid black 1px;
+  height: 150px;
+  background-color: #671300;
+  position: absolute;
+  bottom: 30px;
+}
+
+.window {
+  width: 60px;
+  border: solid black 1px;
+  height: 60px;
+  background-color: aqua;
+  position: absolute;
+  bottom: 120px;
+
+  &:nth-child(1 of .window) {
+    transform: translateX(100px);
+  }
+  &:nth-child(2 of .window) {
+    transform: translateX(-100px);
+  }
 }
