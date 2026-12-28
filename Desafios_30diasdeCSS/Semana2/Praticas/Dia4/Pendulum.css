@@ -1,0 +1,17 @@
+body {
+  background-color: #2C3D4F;
+}
+
+section {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+}
+
+.handle {
+  background-color: white;
+  width: 150px;
+  height: 10px;
+}
